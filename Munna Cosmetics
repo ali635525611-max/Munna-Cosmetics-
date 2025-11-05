@@ -1,0 +1,210 @@
+<!--
+Munna Cos & Scents - Single-file website (index.html)
+How to use:
+1) Save this file as `index.html`.
+2) Open locally in your browser to preview.
+3) To publish: upload to any static host (Netlify, GitHub Pages, Vercel, Hostinger) or place files in your hosting account.
+
+Changeable placeholders: search for `<!-- UPDATE HERE -->` to edit business name, contact or product details.Features:
+
+Red & white modern responsive design
+
+Home banner, Products section, About (English), Contact with WhatsApp quick link
+
+Floating WhatsApp button using the provided link
+
+Simple contact form (sends email via mailto) — for real contact form use a backend or form provider
+
+
+Enjoy — if you want me to also provide separate image assets or a zipped package, tell me. -->
+
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Munna Cos & Scents</title>
+  <meta name="description" content="Munna Cos & Scents - Cosmetics & Perfumes">
+  <style>
+    /* RESET */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;color:#222}/* THEME COLORS */
+:root{--primary:#c8102e; /* red */ --accent:#fff; --muted:#666}
+
+/* LAYOUT */
+header{background:linear-gradient(90deg,var(--primary) 0%, #e11 100%); color:var(--accent); padding:28px 16px}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.brand{display:flex;align-items:center;gap:16px}
+.logo{width:64px;height:64px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--primary);font-weight:700;font-size:22px}
+nav{margin-left:auto}
+nav a{color:var(--accent);text-decoration:none;margin-left:18px;font-weight:600}
+
+/* HERO */
+.hero{display:flex;gap:24px;align-items:center;padding:40px 0}
+.hero .left{flex:1}
+.hero h1{font-size:34px;margin-bottom:12px}
+.hero p{color:var(--muted);margin-bottom:18px}
+.cta{display:inline-block;background:var(--accent);color:var(--primary);padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none}
+.hero .right{flex:1;display:flex;align-items:center;justify-content:center}
+.hero .product-mock{width:320px;height:360px;border-radius:16px;background:linear-gradient(180deg,#fff, #ffecec);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(200,0,0,0.12)}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
+.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+
+/* ABOUT */
+.about{display:flex;gap:22px;align-items:center;padding:30px 0}
+.about img{width:320px;height:220px;object-fit:cover;border-radius:12px}
+
+/* CONTACT */
+.contact-card{background:linear-gradient(180deg,#fff,#fff);border-radius:12px;padding:18px;box-shadow:0 10px 30px rgba(200,0,0,0.06)}
+.contact-row{display:flex;gap:12px;align-items:center}
+.contact-row a{color:var(--primary);text-decoration:none;font-weight:700}
+
+footer{padding:22px 0;text-align:center;color:var(--muted)}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float{position:fixed;right:18px;bottom:18px;background:var(--primary);width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(200,0,0,0.18);z-index:1000}
+.whatsapp-float a{color:#fff;font-weight:700;text-decoration:none}
+
+/* RESPONSIVE */
+@media (max-width:720px){
+  .hero{flex-direction:column}
+  .hero .product-mock{width:240px;height:300px}
+  nav{display:none}
+  .brand{justify-content:space-between}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="logo">M C</div>
+        <div>
+          <div style="font-weight:800;font-size:18px">Munna Cos & Scents</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.9);">Cosmetics & Perfumes</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>  <main class="container" id="home">
+    <section class="hero">
+      <div class="left">
+        <h1>Premium Cosmetics & Exquisite Perfumes</h1>
+        <p>Discover a wide range of beauty products and fragrances. Fast orders, quality guaranteed. Shop your favorite scents and cosmetics today.</p>
+        <a class="cta" href="#products">View Products</a>
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Call / WhatsApp: <a href="tel:03197560048" style="color:var(--accent);font-weight:700">03197560048</a></div>
+      </div>
+      <div class="right">
+        <div class="product-mock">
+          <div style="text-align:center;padding:18px">
+            <div style="font-weight:800;font-size:20px;color:var(--primary)">Munna Cos & Scents</div>
+            <div style="margin-top:6px;color:#333">Cosmetics & Perfumes</div>
+          </div>
+        </div>
+      </div>
+    </section><section id="products">
+  <h2 style="margin-bottom:12px">Our Products</h2>
+  <div class="grid">
+    <!-- Product 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/600x400?text=Perfume+1" alt="Perfume 1">
+      <h3>Luxury Perfume</h3>
+      <p>Long-lasting fragrance, perfect for daily wear and special events.</p>
+    </div>
+    <!-- Product 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/600x400?text=Makeup+Kit" alt="Makeup Kit">
+      <h3>Makeup Kit</h3>
+      <p>Complete makeup set with blush, lipstick, and shades for all skin types.</p>
+    </div>
+    <!-- Product 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/600x400?text=Skincare" alt="Skincare">
+      <h3>Skincare Essentials</h3>
+      <p>Cleansers, moisturizers and serums to keep your skin glowing.</p>
+    </div>
+    <!-- Product 4 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/600x400?text=Body+Mist" alt="Body Mist">
+      <h3>Body Mist</h3>
+      <p>Light and refreshing scents for everyday freshness.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="margin-top:36px">
+  <h2 style="margin-bottom:12px">About Us</h2>
+  <div class="about">
+    <div style="flex:1">
+      <p style="color:var(--muted);font-size:15px">We have every kind of cosmetics and perfumes. To place an order, contact the number below.</p>
+      <ul style="margin-top:12px;color:var(--muted)">
+        <li>High quality branded and local products</li>
+        <li>Quick order processing and delivery</li>
+        <li>Easy returns and customer support</li>
+      </ul>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/640x420?text=Cosmetics+Image" alt="Cosmetics">
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="margin-top:32px">
+  <h2 style="margin-bottom:12px">Contact Us</h2>
+  <div class="grid">
+    <div class="contact-card">
+      <div style="font-weight:800;font-size:16px;margin-bottom:8px">Munna Cos & Scents</div>
+      <div style="color:var(--muted);margin-bottom:8px">Phone: <a href="tel:03197560048">03197560048</a></div>
+      <div style="color:var(--muted);margin-bottom:8px">Email: <a href="mailto:ali635525611@gmail.com">ali635525611@gmail.com</a></div>
+      <div style="color:var(--muted);margin-bottom:12px">Order: We have every kind of cosmetics and perfumes. To place an order, contact the number below.</div>
+      <div style="display:flex;gap:10px;margin-top:8px">
+        <a class="cta" href="https://wa.me/qr/WT56I5PGM7WUA1" target="_blank">Order via WhatsApp</a>
+        <a class="cta" href="mailto:ali635525611@gmail.com" style="background:transparent;color:var(--accent);border:2px solid rgba(255,255,255,0.18);">Email Us</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <form action="mailto:ali635525611@gmail.com" method="post" enctype="text/plain">
+        <label style="display:block;margin-bottom:6px;font-weight:700">Your Name</label>
+        <input type="text" name="name" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-bottom:10px">
+        <label style="display:block;margin-bottom:6px;font-weight:700">Message</label>
+        <textarea name="message" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-bottom:12px" rows="6"></textarea>
+        <button type="submit" class="cta" style="background:var(--primary);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div style="margin-bottom:8px">© <strong>Munna Cos & Scents</strong> — All rights reserved</div>
+      <div style="font-size:13px;color:var(--muted)">Designed with ❤️ • Red & White theme</div>
+    </div>
+  </footer>  <!-- Floating WhatsApp button -->  <div class="whatsapp-float">
+    <a href="https://wa.me/qr/WT56I5PGM7WUA1" target="_blank" aria-label="WhatsApp">WA</a>
+  </div>  <script>
+    // Small JS: smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const id=this.getAttribute('href');
+        if(id==='#') return;
+        const el=document.querySelector(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script></body>
+</html>
